@@ -1,12 +1,10 @@
-# Tower_Defence_Game
+# Tower Defence Game
 
 This was a school homework I made for Introduction to Game Development class.
 
-I watched this tutorial to make the game:
-https://www.youtube.com/playlist?list=PLPV2KyIb3jR4u5jX8za5iU1cqnQPmbzG0
+I watched this tutorial to make the game: https://www.youtube.com/playlist?list=PLPV2KyIb3jR4u5jX8za5iU1cqnQPmbzG0
 
-All the assets are also from the tutorial. Thanks to Asbjorn Thirslund for these amazing videos.
-https://github.com/Brackeys
+All the assets are also from the tutorial. Thanks to Asbjorn Thirslund for these amazing videos. https://github.com/Brackeys
 
 ## Rules
 
@@ -25,9 +23,14 @@ https://github.com/Brackeys
 
 ## Snapshots
 
-![AEN Tower Defense Game Image 1](images/AEN-towerdefense-1.png)
-![AEN Tower Defense Game Image 2](images/AEN-towerdefense-2.png)
-![AEN Tower Defense Game Image 3](images/AEN-towerdefense-3.png)
-![AEN Tower Defense Game Image 4](images/AEN-towerdefense-4.png)
-![AEN Tower Defense Game Image 5](images/AEN-towerdefense-5.png)
-![AEN Tower Defense Game Image 6](images/AEN-towerdefense-6.png)
+![Main Menu](https://aliemrenebiler.github.io/files/projects/tower-defense-game/main-menu.png)
+
+![Scene 1](https://aliemrenebiler.github.io/files/projects/tower-defense-game/scene-1.png)
+
+![Scene 2](https://aliemrenebiler.github.io/files/projects/tower-defense-game/scene-2.png)
+
+![Scene 3](https://aliemrenebiler.github.io/files/projects/tower-defense-game/scene-3.png)
+
+![Scene 4](https://aliemrenebiler.github.io/files/projects/tower-defense-game/scene-4.png)
+
+![Ending](https://aliemrenebiler.github.io/files/projects/tower-defense-game/ending.png)
